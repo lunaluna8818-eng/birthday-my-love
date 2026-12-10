@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birthday My Love ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+ margin:0;
+ background:radial-gradient(circle,#650d19,#180306);
+ color:#ffe8df;
+ font-family:Georgia,serif;
+ text-align:center;
+ overflow-x:hidden;
+}
+
+section{
+ min-height:100vh;
+ padding:35px 20px;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ position:relative;
+}
+
+h1{color:#ffb6b6}
+.script{font-family:cursive;font-size:40px}
+
+button{
+ background:#a51d32;
+ color:white;
+ border:1px solid pink;
+ padding:13px 25px;
+ border-radius:25px;
+ margin:12px;
+ cursor:pointer;
+}
+
+input{
+ padding:13px;
+ border-radius:12px;
+ background:#27060c;
+ color:white;
+ border:1px solid pink;
+ text-align:center;
+}
+
+.heart{
+ position:fixed;
+ bottom:-30px;
+ animation:terbang 7s linear infinite;
+ pointer-events:none;
+ z-index:0;
+}
+
+@keyframes terbang{
+ to{
+  transform:translateY(-110vh) rotate(360deg);
+  opacity:0;
+ }
+}
+
+.card{
+ background:#f3dfc9;
+ color:#552029;
+ padding:25px;
+ width:100%;
+ max-width:400px;
+ border:7px double #b18a69;
+ box-shadow:0 10px 30px #160000;
+}
+
+.card p{
+ line-height:1.9;
+ text-align:left;
+}
+
+#gift,#content{display:none}
+
+.gift{
+ font-size:110px;
+ animation:gerak 2s infinite;
+ cursor:pointer;
+ filter:drop-shadow(0 10px 15px #100000);
+}
+
+@keyframes gerak{
+ 50%{
+  transform:translateY(-15px) rotate(5deg) scale(1.08);
+ }
+}
+
+.calendar{
+ background:#f3dfc9;
+ color:#56202a;
+ padding:20px;
+ max-width:350px;
+ width:100%;
+}
+
+.days{
+ display:grid;
+ grid-template-columns:repeat(7,1fr);
+ gap:10px;
+ margin-top:15px;
+}
+
+.days span{padding:5px}
+
+.mark{
+ border:2px solid #a51d32;
+ border-radius:50%;
+ color:#a51d32;
+ font-weight:bold;
+}
+
+.gallery{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:15px;
+ max-width:400px;
+}
+
+.photo{
+ background:#f3dfc9;
+ padding:8px;
+ color:#54202a;
+ transform:rotate(-3deg);
+}
+
+.photo:nth-child(even){transform:rotate(3deg)}
+
+.photo img{
+ width:100%;
+ height:170px;
+ object-fit:cover;
+}
+
+.music{
+ position:fixed;
+ bottom:15px;
+ right:15px;
+ z-index:5;
+ background:#8d1729;
+ border-radius:30px;
+ padding:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PASSWORD -->
+<div id="passwordPage">
+<section>
+<h1 class="script">A Gift For You ❤️</h1>
+<div style="font-size:65px">💌</div>
+<p>Masukkan password untuk membuka hadiahmu.</p>
+
+<input id="pass" type="password" placeholder="Password">
+
+<button onclick="check()">OPEN MY GIFT ❤️</button>
+
+<p id="error"></p>
+</section>
+</div>
+
+<!-- HADIAH PEMBUKA -->
+<div id="gift">
+<section>
+<h1 class="script">Happy Birthday!</h1>
+
+<div class="gift" onclick="openGift()">🎁</div>
+
+<p>Tekan hadiah di atas, sayang ❤️</p>
+</section>
+</div>
+
+<!-- ISI WEBSITE -->
+<div id="content">
+
+<!-- PEMBUKAAN -->
+<section>
+<h1 class="script">Happy Birthday Cintaa!</h1>
+
+<div style="font-size:70px">❤️</div>
+
+<div class="card">
+<p>
+Happy birtday cintaa naa lunaa inii untuk orangg
+yangg palingg lunaa cayanggg.hari inii lunaa moo
+berikan sesuatuu yangg beebedaa,kejutann kecill
+untukk sayangg tercintaaa❤️
+</p>
+</div>
+</section>
+
+<!-- KALENDER -->
+<section>
+<h1 class="script">Your Special Day</h1>
+
+<div class="calendar">
+<h2>January 2009</h2>
+
+<div class="days">
+<span>S</span><span>M</span><span>T</span>
+<span>W</span><span>T</span><span>F</span><span>S</span>
+
+<span></span><span></span><span></span><span></span>
+<span>1</span>
+<span class="mark">2 ❤️</span>
+<span>3</span>
+
+<span>4</span><span>5</span><span>6</span><span>7</span>
+<span>8</span><span>9</span><span>10</span>
+
+<span>11</span><span>12</span><span>13</span>
+<span>14</span><span>15</span><span>16</span><span>17</span>
+
+<span>18</span><span>19</span><span>20</span>
+<span>21</span><span>22</span><span>23</span><span>24</span>
+
+<span>25</span><span>26</span><span>27</span>
+<span>28</span><span>29</span><span>30</span><span>31</span>
+</div>
+</div>
+
+<p>2 Januari 2009 ❤️</p>
+</section>
+
+<!-- SURAT -->
+<section>
+<h1 class="script">A Letter For You</h1>
+
+<div class="card">
+<p>
+Happy birthday! tiimakacii sudaa hadir dan menjadi
+bagian paling pentingg di hidupp lunaaa
+</p>
+
+<p>
+lunaa mungkin tidakk bisaa berikan hal yang sempurna,
+tetapi lunaa selalu memberikan terbaikk buatt sayanggg
+</p>
+
+<p>
+di 18 inii semogaa sayangg panjangg umurr sehatt
+selaluu yaaa,di mudahh kann segala sesuatuu dann
+tercapaii segala cita - cita nyaa aminnn.doa terbaik
+untuk kamuu sayanggg.
+</p>
+
+<p>
+<b>
+TETAP MENJADII SAYANGG YANGG LUNAA KENAL YAAA❤️😙
+</b>
+</p>
+</div>
+</section>
+
+<!-- GALERI FOTO -->
+<section>
+<h1 class="script">Our Memories</h1>
+<p>Our little memories ❤️</p>
+
+<div class="gallery">
+
+<div class="photo">
+<img src="foto1.jpg" alt="Foto 1">
+<p>My favorite ❤️</p>
+</div>
+
+<div class="photo">
+<img src="foto2.jpg" alt="Foto 2">
+<p>Beautiful memory</p>
+</div>
+
+<div class="photo">
+<img src="foto3.jpg" alt="Foto 3">
+<p>Just us</p>
+</div>
+
+<div class="photo">
+<img src="foto4.jpg" alt="Foto 4">
+<p>Forever memory</p>
+</div>
+
+</div>
+</section>
+
+<!-- HADIAH PALING AKHIR -->
+<section>
+<h1 class="script">A Little Gift</h1>
+
+<div style="font-size:100px">🎁</div>
+
+<div class="card">
+<h3>
+"hadiah tak seberapa dari ku karna kamu super membanggakan"
+</h3>
+
+<p>
+hahaha inii hadian sederhana dari lunaa,
+semogaa sukaa yaaa.
+</p>
+</div>
+</section>
+
+<!-- PENUTUP -->
+<section>
+<h1 class="script">Happy Birthday!</h1>
+
+<div style="font-size:75px">❤️</div>
+
+<p>With love, from Luna.</p>
+
+<h2 class="script">Love You! 😙</h2>
+</section>
+
+</div>
+
+<!-- MUSIK -->
+<div class="music" id="musicBox" style="display:none">
+<button onclick="toggleMusic()" id="musicButton">
+▶ MUSIC
+</button>
+</div>
+
+<audio id="song" src="tiktok_mp3 (1).mp3" loop></audio>
+
+<script>
+
+function check(){
+ if(document.getElementById("pass").value==="100326"){
+  document.getElementById("passwordPage").style.display="none";
+  document.getElementById("gift").style.display="block";
+ }else{
+  document.getElementById("error").innerText="Password salah ❤️";
+ }
+}
+
+function openGift(){
+ document.getElementById("gift").style.display="none";
+ document.getElementById("content").style.display="block";
+ document.getElementById("musicBox").style.display="block";
+ window.scrollTo(0,0);
+}
+
+let playing=false;
+
+function toggleMusic(){
+ const song=document.getElementById("song");
+
+ if(!playing){
+  song.play().then(()=>{
+   playing=true;
+   document.getElementById("musicButton").innerText="⏸ PAUSE";
+  }).catch(()=>{
+   alert("Tambahkan file tiktok_mp3(1).mp3 ke folder website dulu ya ❤️");
+  });
+ }else{
+  song.pause();
+  playing=false;
+  document.getElementById("musicButton").innerText="▶ MUSIC";
+ }
+}
+
+setInterval(()=>{
+ let h=document.createElement("img");
+ h.className="heart";
+
+ h.src=[
+  "foto.jpg",
+  "fotoaku.jpg",
+  "fotokita.jpg",
+  "fotodia.jpg"
+ ][Math.floor(Math.random()*4)];
+
+ h.style.left=Math.random()*100+"%";
+ h.style.width="65px";
+ h.style.height="65px";
+ h.style.objectFit="cover";
+ h.style.borderRadius="50%";
+ h.style.border="2px solid pink";
+
+ document.body.appendChild(h);
+
+ setTimeout(()=>h.remove(),7000);
+},600);
+
+</script>
+
+</body>
+</html>
